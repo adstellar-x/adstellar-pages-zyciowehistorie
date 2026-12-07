@@ -1,0 +1,10 @@
+
+.contact-preview { max-width: 560px; margin: 0 auto; text-align: left; }
+.contact-preview fieldset { border: 0; padding: 0; min-width: 0; }
+.contact-preview [hidden] { display: none !important; }
+.nature-offer-notice .note-wrap { display: block; }
+.nature-offer-notice .note-text { min-width: 0; text-align: center; }
+.nature-offer-notice .note-text p { text-align: center; }
+.nature-offer-notice .note-text .btn { max-width: 100%; white-space: normal; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

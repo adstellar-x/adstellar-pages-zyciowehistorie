@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="robots" content="noindex, nofollow">
+        <title>GOTOWE!</title>
+        <link rel="icon" type="image/x-icon" href="/media/favicon-v1.ico">
+        <link href="/css/submission.css" rel="stylesheet">
+        <link href="/css/form-validation.css" rel="stylesheet">
+        <link href="/css/thankyou.css" rel="stylesheet">
+    </head>
+    <body class="thankyou-page">
+        <main class="thankyou-card">
+            <header class="thankyou-header">
+                <p id="submission-status" class="status-badge" role="status">Sprawdzanie zgłoszenia</p>
+                <h1 id="submission-heading">Potwierdź swoje dane</h1>
+            </header>
+            <div class="product-intro">
+                <div class="product-image">
+                    <img src="/media/img_product_4_limevia_no_tabs-v1.png" alt="Produkt Limevia Pure" width="180" height="300">
+                </div>
+                <div class="product-explanation">
+                    <div id="product-text" hidden>
+                        <p><strong>Dziękujemy za złożenie zamówienia!</strong></p>
+                        <p>Przesyłka zostanie doręczona przez kuriera w ciągu 2–3 dni roboczych.</p>
+                        <p>Prosimy o przygotowanie się na odbiór paczki — płatność nastąpi przy odbiorze (za pobraniem).</p>
+                        <p>Możesz zapłacić gotówką lub kartą u kuriera. Warto mieć przygotowaną odliczoną kwotę, aby sprawnie odebrać przesyłkę.</p>
+                        <p>Dziękujemy za zaufanie i życzymy miłego dnia!</p>
+                    </div>
+                </div>
+            </div>
+            <section class="confirmation-section" aria-labelledby="confirmation-title">
+                <h2 id="confirmation-title">Potwierdzenie danych kontaktowych:</h2>
+                <form id="submission-confirmation" method="post" action="/thankyou/" novalidate>
+                    <div class="confirmation-layout">
+                        <section id="saved-summary" class="data-preview" aria-labelledby="saved-title" hidden>
+                            <h3 id="saved-title">Przesłane dane:</h3>
+                            <dl>
+                                <div><dt>Imię:</dt><dd data-saved-field="first_name"></dd></div>
+                                <div><dt>Nazwisko:</dt><dd data-saved-field="last_name"></dd></div>
+                                <div><dt>Telefon:</dt><dd data-saved-field="phone"></dd></div>
+                                <div><dt>Ulica:</dt><dd data-saved-field="street"></dd></div>
+                                <div><dt>Numer domu / mieszkania:</dt><dd data-saved-field="building_and_apartment"></dd></div>
+                                <div><dt>Miasto:</dt><dd data-saved-field="city"></dd></div>
+                                <div><dt>Kod pocztowy:</dt><dd data-saved-field="postal_code"></dd></div>
+                            </dl>
+                        </section>
+                        <section id="confirmation-choices" class="choice-box" aria-labelledby="choices-title">
+                            <h3 id="choices-title">Czy wszystko się zgadza?</h3>
+                            <div class="submission-actions">
+                                <button id="confirm-saved" type="button" data-submission-primary disabled>✅ Tak, dane są prawidłowe</button>
+                                <button id="edit-saved" type="button" aria-expanded="false" aria-controls="confirmation-editor" disabled>📝 Chcę poprawić dane</button>
+                            </div>
+                        </section>
+                    </div>
+                    <section id="confirmation-editor" class="submission-editor" aria-labelledby="editor-title" hidden>
+                        <h3 id="editor-title">📝 Popraw dane kontaktowe</h3>
+                        <p class="editor-description">Zaktualizuj pola, które chcesz poprawić.</p>
+                        <div class="editor-grid">
+                            <div class="editor-field">
+                                <label for="first-name">Imię <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input id="first-name" type="text" autocomplete="given-name" required maxlength="100" disabled>
+                            </div>
+                            <div class="editor-field">
+                                <label for="last-name">Nazwisko <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input id="last-name" type="text" autocomplete="family-name" required maxlength="100" disabled>
+                            </div>
+                            <div class="editor-field">
+                                <label for="phone">Numer telefonu <span class="required-mark" aria-hidden="true">*</span></label>
+                                <div class="national-phone"><span>+48</span><input id="phone" type="tel" autocomplete="tel" inputmode="numeric" required maxlength="9" data-national-phone disabled></div>
+                            </div>
+                            <div class="editor-field editor-street">
+                                <label for="street">Ulica <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input id="street" type="text" autocomplete="address-line1" required maxlength="200" disabled>
+                            </div>
+                            <div class="editor-field">
+                                <label for="building">Numer domu / mieszkania <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input id="building" type="text" autocomplete="address-line2" required maxlength="50" disabled>
+                            </div>
+                            <div class="editor-field">
+                                <label for="city">Miasto <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input id="city" type="text" autocomplete="address-level2" required maxlength="100" disabled>
+                            </div>
+                            <div class="editor-field">
+                                <label for="postal-code">Kod pocztowy <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input id="postal-code" type="text" autocomplete="postal-code" required maxlength="32" data-postal-code disabled>
+                            </div>
+                        </div>
+                        <div class="submission-actions"><button type="submit" data-submission-primary disabled>Zapisz i potwierdź dane</button></div>
+                    </section>
+                    <p id="submission-message" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </main>
+        <script src="/js/form-validation.js" defer></script>
+        <script src="/js/form-environment.js" defer></script>
+        <script src="/js/form-config.js?v=728b123" defer></script>
+        <script src="/js/submission-client.js?v=autosave-v1" defer></script>
+        <script src="/js/submission-ui.js?v=autosave-v1" defer></script>
+    </body>
+</html>

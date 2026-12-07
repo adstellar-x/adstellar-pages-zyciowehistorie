@@ -1,0 +1,11 @@
+.phone-error {
+    margin: 8px 0 0;
+    color: #a01931;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.phone-error[hidden] {
+    display: none !important;
+}

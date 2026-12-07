@@ -1,0 +1,786 @@
+
+        :root {
+            --green: #6ED966FF;
+            --light-green: #B2FB9FFF;
+            --purple: #b2fb9f;
+            --gray: #555;
+            --bg-dark: #0d0d1a;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg-dark);
+            color: #fff;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* ── Background layers ── */
+        .bg-layer {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .bg-step-0,
+        .bg-step-1,
+        .bg-step-2,
+        .bg-step-3,
+        .bg-step-4,
+        .bg-step-5,
+        .bg-step-6 {
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* ── Wrapper ── */
+        #app {
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+        }
+
+        /* ── Steps ── */
+        .step {
+            display: none;
+            animation: fadeIn .35s ease;
+        }
+
+        .step.active {
+            display: block;
+        }
+
+        /* ── Logo ── */
+        .logo {
+            height: 90px;
+            max-width: 100%;
+            filter: drop-shadow(0 0 20px rgba(99, 176, 47, 0.4)) drop-shadow(0 0 40px rgba(99, 176, 47, 0.2));
+        }
+
+        .logo-lg {
+            height: 100px;
+            max-width: 100%;
+            filter: drop-shadow(0 0 25px rgba(99, 176, 47, 0.5)) drop-shadow(0 0 50px rgba(99, 176, 47, 0.25));
+        }
+
+
+        .logo-thankyou {
+            position: relative;
+            z-index: 2;
+            display: block;
+            height: 120px;
+            max-width: 100%;
+            -webkit-filter:
+                drop-shadow(0 0 80px rgba(170, 90, 255, 1))
+                drop-shadow(0 0 200px rgba(150, 50, 255, 0.9))
+                drop-shadow(0 0 400px rgba(130, 0, 255, 0.8));
+            filter:
+                drop-shadow(0 0 80px rgba(170, 90, 255, 1))
+                drop-shadow(0 0 200px rgba(150, 50, 255, 0.9))
+                drop-shadow(0 0 400px rgba(130, 0, 255, 0.8));
+            transform: translateZ(0);
+            backface-visibility: hidden;
+        }
+
+        .logo-thankyou-ios {
+            -webkit-filter: none !important;
+            filter: none !important;
+            transform: none;
+            backface-visibility: visible;
+        }
+
+        .logo-thankyou-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        .logo-thankyou-wrapper::before {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 50%;
+
+            width: 1200px;
+            height: 1200px;
+
+            transform: translate(-50%, -50%);
+
+            background: radial-gradient(
+                circle,
+                rgba(140, 0, 255, 0.2) 0%,
+                rgba(140, 0, 255, 0.24) 25%,
+                rgba(140, 0, 255, 0.25) 50%,
+                transparent 80%
+            );
+
+            filter: blur(180px);
+            z-index: -1;
+            pointer-events: none;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 576px) {
+            .logo-lg {
+                height: 120px;
+            }
+
+            .logo-thankyou {
+                height: 100px;
+            }
+
+            .logo-thankyou-wrapper::before {
+                width: 700px;
+                height: 700px;
+                filter: blur(120px);
+                opacity: 0.65;
+            }
+        }
+
+        /* ── Heading ── */
+        .hero-title {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 600;
+            line-height: 1.3;
+            color: #000;
+        }
+
+        .hero-sub {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            font-weight: 500;
+            line-height: 1.4;
+            color: #1a1a1a;
+        }
+
+        /* ── Quiz questions ── */
+        .quiz-question {
+            color: #000;
+        }
+
+        /* ── Success heading ── */
+        .success-heading {
+            color: #000;
+        }
+
+        /* ── Form description text ── */
+        .form-description {
+            color: #000 !important;
+        }
+
+        /* ── Tile card ── */
+        .tile {
+            background: #fff;
+            color: #222;
+            border-radius: 16px;
+            padding: 2rem 2.5rem;
+        }
+
+        /* ── Quiz buttons ── */
+        .quiz-btn {
+            display: block;
+            width: 100%;
+            max-width: 360px;
+            padding: .9rem 1.5rem;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #111;
+            background: var(--green);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background .2s, transform .15s;
+            text-align: center;
+        }
+
+        .quiz-btn:hover {
+            background: var(--light-green);
+            /*color: #fff;*/
+            transform: translateY(-2px);
+        }
+
+        /* ── Progress steps ── */
+        .progress-steps {
+            display: flex;
+            align-items: center;
+            gap: 0;
+            position: absolute;   /* ← zmiana */
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .progress-steps::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 36px;
+            right: 36px;
+            height: 2px;
+            background: var(--green);
+            transform: translateY(-50%);
+            z-index: 0;
+        }
+
+        .step-dot {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--green);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: .95rem;
+            position: relative;
+            z-index: 1;
+            flex-shrink: 0;
+            margin: 0 4px;
+        }
+
+        .step-dot.active {
+            background: var(--light-green);
+        }
+
+        .step-dot.done svg,
+        .step-dot.done-true svg {
+            width: 20px;
+            height: 20px;
+            display: block;
+        }
+
+        .step-spacer {
+            width: 10px;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 576px) {
+            .step-dot {
+                width: 36px;
+                height: 36px;
+                font-size: 0.85rem;
+                margin: 0 2px;
+            }
+
+            .step-dot.done svg,
+            .step-dot.done-true svg {
+                width: 18px;
+                height: 18px;
+            }
+
+            .progress-steps::before {
+                left: 24px;
+                right: 24px;
+            }
+        }
+
+        /* ── Back button ── */
+        .btn-back {
+            background: none;
+            border: none;
+            color: #333;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            padding: 0;
+            transition: color .2s;
+        }
+
+        .btn-back:hover {
+            color: #000;
+        }
+
+        /* ── Postal input ── */
+        .postal-input {
+            height: 64px;
+            font-size: 1.1rem;
+            font-family: 'Poppins', sans-serif;
+            border-radius: 10px;
+            border: 1.5px solid #aaa;
+            padding: 0 1rem;
+            color: #333;
+            width: 100%;
+        }
+
+        .postal-input:focus {
+            outline: none;
+            border-color: var(--green);
+        }
+        @media (max-width: 576px) {
+            .btn-back span {
+                display: none;
+            }
+        }
+        /* ── Form inputs ── */
+        .form-input {
+            height: 64px;
+            font-size: 1.1rem;
+            font-family: 'Poppins', sans-serif;
+            border: none;
+            border-radius: 10px;
+            padding: 0 1.2rem;
+            color: #333;
+            width: 100%;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .12);
+        }
+
+        .form-input:focus {
+            outline: none;
+            box-shadow: 0 2px 12px rgba(99, 176, 47, .4);
+        }
+
+        .form-input.is-invalid {
+            box-shadow: 0 0 0 2px #dc3545;
+        }
+
+        .error-msg {
+            color: #dc3545;
+            font-size: .78rem;
+            margin-top: 3px;
+            display: none;
+        }
+
+        .error-msg.show {
+            display: block;
+        }
+
+        /* ── Pros bar ── */
+        .pros-bar {
+            border-top: 1px solid #444;
+            border-bottom: 1px solid #444;
+            padding: 2rem 0;
+        }
+
+        .pro-item {
+            display: flex;
+            align-items: flex-start;
+            justify-content: left;
+            gap: 12px;
+        }
+
+        .pro-icon {
+            color: var(--green);
+            flex-shrink: 0;
+        }
+
+        .pro-text {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #000;
+            line-height: 1.35;
+        }
+
+        @media (max-width: 576px) {
+            .pro-item {
+                width: 100%;
+                max-width: 330px;
+                margin: 0 auto;
+                justify-content: flex-start;
+            }
+
+            .pro-text {
+                text-align: left;
+            }
+        }
+
+        /* ── Bottom note ── */
+        .bottom-note {
+            color: #1a1a1a;
+            font-size: .95rem;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .bottom-note span {
+            color: var(--green);
+        }
+
+        /* ── Footer ── */
+        footer a {
+            color: #333;
+            font-size: .85rem;
+            text-decoration: underline;
+        }
+
+        footer a:hover {
+            color: #000;
+        }
+
+        footer p {
+            color: #555;
+            font-size: .78rem;
+        }
+
+        /* ── Step 5 contact form tile ── */
+        #step-5 .tile {
+            background: transparent;
+            padding: 0;
+        }
+
+        /* ── Step 6 points ── */
+        .point-num {
+            width: 52px;
+            height: 36px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .num-1 {
+            background: var(--purple);
+            color: #fff;
+        }
+
+        .num-2 {
+            background: var(--green);
+            color: #fff;
+        }
+
+        .num-3 {
+            background: var(--gray);
+            color: #fff;
+        }
+
+        /* ── Step 6 centering (scope only main layout row) ── */
+        .step6-main-row {
+            justify-content: center;
+        }
+
+        @media (max-width: 1024px) {
+            #step-6 .col-lg-7 {
+                max-width: 520px;
+            }
+        }
+
+        /* ── Step 6 confirmation panel ── */
+        .s6-confirm-panel {
+            background: #fff;
+            border-top: 1px solid #d1d5db;
+        }
+
+        .s6-data-preview-box {
+            border: 1px solid #d1fae5;
+            background: #f8fffb;
+            border-radius: .75rem;
+            padding: .95rem 1rem;
+        }
+
+        .s6-data-preview-title {
+            font-size: .95rem;
+            font-weight: 700;
+            color: #065f46;
+            margin-bottom: .75rem;
+        }
+
+        .s6-data-item {
+            font-size: .98rem;
+            margin-bottom: .48rem;
+            line-height: 1.35;
+        }
+
+        .s6-data-item-label {
+            color: #4b5563;
+            font-weight: 600;
+            margin-right: .2rem;
+        }
+
+        .s6-data-item-value {
+            color: #111827;
+            font-weight: 500;
+            overflow-wrap: break-word;
+        }
+
+        .s6-choice-box {
+            border: 1px solid #c1c1c1;
+            border-radius: .75rem;
+            padding: .85rem 1rem;
+            background: #fff;
+        }
+
+        .s6-choice-title {
+            font-size: .95rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: .6rem;
+        }
+
+        .s6-edit-header {
+            padding: 1rem 1rem 0;
+            padding-left: 1.5rem;
+            text-align: left;
+        }
+
+        .s6-edit-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: .25rem;
+        }
+
+        .s6-edit-subtitle {
+            font-size: .9rem;
+            color: #6b7280;
+            margin-bottom: 0;
+        }
+
+        /* Keep the phone input row aligned to the left even when only one column is present */
+        #edit-multistep-form .row {
+            justify-content: flex-start;
+        }
+
+        @media (max-width: 576px) {
+            .aid-img {
+                max-width: 150px;
+            }
+        }
+
+        /* ── Quiz radio options ── */
+        .quiz_options {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .option {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #fff;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 14px 18px;
+            cursor: pointer;
+            font-size: 1.05rem;
+            font-weight: 500;
+            color: #222;
+            transition: border-color .2s, background .2s, transform .15s;
+            user-select: none;
+        }
+
+        .option:hover {
+            border-color: var(--green);
+            background: #f4fff2;
+            transform: translateY(-1px);
+        }
+
+        .option-radio {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            border: 2px solid #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: border-color .2s;
+        }
+
+        .option:hover .option-radio {
+            border-color: var(--green);
+        }
+
+        .circle {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--green);
+            opacity: 0;
+            transition: opacity .2s;
+        }
+
+        .option:hover .circle {
+            opacity: 1;
+        }
+
+        /* ── Fade transition ── */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ── "Poznaj zalety" arrow link ── */
+        .know-more {
+            color: #4f7a3a;
+            text-decoration: none;
+            font-size: 1.35rem;
+            font-weight: 600;
+        }
+
+        .know-more:hover {
+            color: #2f5a1c;
+        }
+
+        /* ── Embedded two-step form styling ── */
+        .jotform-tile {
+            background: rgba(225, 225, 225, 0.15);
+            border: 2px solid rgba(255, 255, 255, .08);
+        }
+
+        #jotform-form .form-all.container,
+        #edit-multistep-form .form-all.container {
+            margin-top: 0 !important;
+            padding: 0;
+            max-width: 100%;
+        }
+
+        #jotform-form .form-label,
+        #edit-multistep-form .form-label {
+            color: #000;
+            font-size: .84rem;
+            margin-bottom: .35rem;
+            font-weight: 600;
+        }
+
+        #jotform-form .nv-input,
+        #edit-multistep-form .nv-input,
+        #jotform-form .input-group-text {
+            height: 64px;
+            border-radius: 10px;
+            border: none;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        #edit-multistep-form .input-group-text {
+            height: 64px;
+            border-radius: 10px;
+            border: none;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        #jotform-form .nv-input,
+        #edit-multistep-form .nv-input {
+            color: #333;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .12);
+        }
+
+        #jotform-form .nv-input:focus,
+        #edit-multistep-form .nv-input:focus {
+            box-shadow: 0 2px 12px rgba(99, 176, 47, .4);
+        }
+
+        #jotform-form .input-group-text,
+        #edit-multistep-form .input-group-text {
+            background: #fff;
+            color: #222;
+            font-weight: 600;
+            padding: 0 1rem;
+        }
+
+        #jotform-form .invalid-feedback,
+        #edit-multistep-form .invalid-feedback {
+            font-size: .78rem;
+            margin-top: .25rem;
+        }
+
+        #jotform-form .nv-submit-btn,
+        #edit-multistep-form .nv-submit-btn {
+            max-width: 100%;
+            font-size: 1.05rem;
+        }
+
+        #jotform-form .nv-submit-btn:disabled,
+        #edit-multistep-form .nv-submit-btn:disabled {
+            opacity: .6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        #jotform-form .alert,
+        #edit-multistep-form .alert {
+            font-size: .88rem;
+        }
+
+        .edit-data-toggle {
+            max-width: 100%;
+            font-size: 1rem;
+        }
+
+        .edit-data-title {
+            color: #000;
+            font-size: 1rem;
+        }
+
+        /* ── Step-6 action buttons ── */
+        .quiz-btn-sm {
+            display: block;
+            width: 100%;
+            padding: .65rem 1.2rem;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #111;
+            background: var(--green);
+            border: 2px solid var(--green);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background .2s, transform .15s;
+            text-align: center;
+        }
+
+        .quiz-btn-sm:hover {
+            background: var(--light-green);
+            border-color: var(--light-green);
+            transform: translateY(-2px);
+        }
+
+        .quiz-btn-sm:disabled {
+            opacity: .6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .quiz-btn-sm-outline {
+            display: block;
+            width: 100%;
+            padding: .65rem 1.2rem;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #2a7a1e;
+            background: transparent;
+            border: 2px solid var(--green);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background .2s, color .2s, transform .15s;
+            text-align: center;
+        }
+
+        .quiz-btn-sm-outline:hover {
+            background: var(--green);
+            color: #111;
+            transform: translateY(-2px);
+        }
+
+        .quiz-btn-sm-outline:disabled {
+            opacity: .5;
+            cursor: not-allowed;
+            transform: none;
+        }
+    

@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limevia Pure</title>
+
+
+    <link href="/css/custom.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.min.css">
+
+    <link rel="icon" type="image/x-icon" href="/media/favicon-v1.ico">
+
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/css/article.css"><meta name="robots" content="noindex, nofollow"><link href="/css/contact-preview.css" rel="stylesheet"><link href="/css/submission.css" rel="stylesheet"><link href="/css/form-validation.css" rel="stylesheet"></head>
+
+<body>
+
+
+
+
+
+
+<div class="wrapper">
+    <header class="header">
+        <div class="header-head">
+            <div class="header-head--desk">
+                <div class="header-head-logo">
+                    <svg class="b-lazy b-error" xmlns="http://www.w3.org/2000/svg" width="49" height="48" viewbox="0 0 49 48" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M45.9436 30.2332C46.8289 16.4069 30.1612 21.0882 29.3358 7.74358C31.3 17.4637 44.4404 15.9018 45.9114 25.502C45.1275 14.8344 39.5164 2.69702 26.3451 6.19289C42.305 -0.539712 48.5248 17.7168 45.9433 30.2332M48.5 23.9305C48.5 27.7282 47.6189 31.3193 46.0514 34.5132L46.0443 34.528L46.0372 34.5425L46.0301 34.5573L46.0224 34.5718L46.0198 34.5782L46.0153 34.5869L46.0083 34.6013L46.0012 34.6161L45.9938 34.6306L45.9867 34.6454L45.9822 34.6538L45.9793 34.6602L45.9722 34.6747C45.4263 35.7652 44.8013 36.8095 44.1036 37.7979C45.4209 23.0263 25.8095 22.2878 26.5594 7.56192C24.2828 24.1918 44.0453 24.8403 43.8983 38.0779C40.5368 37.2777 37.2492 34.9296 37.4541 31.4238C36.7277 34.9049 39.3697 37.8005 42.2249 40.1353C36.1268 36.806 33.5228 31.4154 34.4888 26.4061C32.8682 31.5569 34.4354 36.8478 40.5239 41.7333C32.854 37.7304 30.5241 31.4263 32.0077 24.5703C29.3538 22.6961 24.3002 17.8637 24.582 10.4797C23.0781 15.2935 24.4803 18.145 24.371 20.3217C24.2297 23.1861 20.5214 24.9802 20.4722 26.2431C20.4082 27.8758 24.4819 27.5733 21.5611 29.6834C21.1191 30.665 21.8972 31.0273 23.8456 31.1514C22.2215 32.1543 21.8692 33.0883 22.8404 33.5725C25.5467 33.5667 23.9293 35.7247 24.0129 37.0394C24.0734 38.0033 25.2292 38.3892 26.6867 38.4467C28.9951 38.5377 32.0595 37.8053 32.7192 37.2449C32.3268 37.7043 32.0662 37.8596 31.5766 38.0339C32.9917 38.9827 34.66 41.7921 34.2305 45.9166C31.2337 47.255 27.913 48 24.4186 48C20.386 48 16.5856 47.0088 13.2462 45.2575C18.2979 45.9902 23.6449 45.1658 27.5312 42.404C19.8018 45.5613 7.94748 44.4154 3.29853 35.5032C5.01149 37.1764 12.6315 40.0373 19.4125 36.2938C-11.4763 43.3283 -2.44928 -7.28357 31.4296 0.8978C4.03808 -4.56963 -5.51234 29.3988 15.9699 31.0058C5.89837 29.9097 2.21704 18.6482 11.2573 13.7222C3.55813 19.2665 8.77838 27.4456 16.2038 27.5263C10.3569 26.7531 9.78268 19.3723 16.8021 19.1633C10.3411 20.0465 12.1869 26.0962 16.9234 25.4287C19.0542 25.1288 19.6635 23.1135 19.8204 20.95C20.227 15.342 19.1915 11.4925 24.1487 6.97033C23.9328 6.553 23.8537 6.05432 23.9309 5.66464C27.7145 2.50154 32.9476 1.74082 37.7111 4.18565C44.5324 7.68571 48.5 16.5458 48.5 23.9301V23.9305Z" fill="#FF58AE"></path>
+                    </svg>
+                </div>
+                <div class="header-head-text">Prawdziwe życie <span style="color: #ff58ae">kobiet</span></div>
+            </div>
+        </div>
+        <div class="header-nav-wrap">
+            <div class="container container--large">
+                <div class="header-nav">
+                    <a href="#scroll" class="btn btn-outline-primary rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2">Wiadomości</a>
+                    <a href="#scroll" class="btn btn-outline-primary rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2">Zdrowie</a>
+                    <a href="#scroll" class="btn btn-outline-primary rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2">Aktywność</a>
+                    <a href="#scroll" class="btn btn-outline-primary rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2">Dokumentacja</a>
+                    <a href="#scroll" class="btn btn-outline-primary rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2">Centrum
+                        prasowe</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="content">
+        <div class="container container--large">
+            <h1>
+                <b style="color: #ff58ae">«Schudłam 43 kg w 2 miesiące – teraz jestem szczuplejsza od mojej
+                    córki!»</b><b style="color: #2f016a"> Kto by pomyślał, że sekret pięknej sylwetki (bez diety i
+                ćwiczeń!) odkryję... na miejskim targu!</b>
+            </h1>
+            <hr>
+            <div class="post-date"><span class="comment_date">24.10.2025</span> 10:24</div>
+            <hr>
+            <blockquote class="blockquote bg-light p-3 border-start border-4 border-info rounded">
+                <i>Jestem zdrowa, wyglądam świetnie i czuję się o 30 lat młodsza... Co więcej, ponownie wyszłam za mąż i
+                    znalazłam szczęście. A myślałam, że nic dobrego mnie już nie spotka!</i> - mówi Halina Kowalewska
+                (57 lat) z Katowic.
+            </blockquote>
+
+
+        </div>
+        <div class="container my-5" style="max-width: 650px">
+            <div class="card shadow-lg border-0 overflow-hidden rounded-4">
+                <div class="row g-0">
+                    <img src="/media/before_after-v1.jpg" alt="" class="b-lazy b-loaded">
+                </div>
+                <div class="card-body text-center bg-warning text-white fw-medium fs-5 py-3">
+                    W ciągu 2 miesięcy z grubej kobiety stałam się zgrabną kocicą, której
+                    wszyscy nieustannie prawią komplementy. To niesamowite, że teraz każda kobieta ma taką szansę!
+                </div>
+            </div>
+        </div>
+
+        <div class="information">
+            <div class="container" style="max-width: 1100px">
+                <p class="text-white text-center">
+                    Pani Halina jest jedną z pierwszych kobiet w Polsce, które wypróbowały metodę odchudzania znaną jako
+                    "japoński sekret szczupłej sylwetki". Odkryj sekret formuły, która uwolniła panią Halinę od otyłości
+                    i która może pomóc także Tobie.
+                </p>
+            </div>
+        </div>
+
+        <div class="container" style="max-width: 1000px">
+            <p>− Mamo, zadbaj o siebie, otyłość skraca życie o 7 lat! – mówiła mi moja córka Monika, która mieszka w
+                Irlandii, za każdym razem, gdy się widziałyśmy. Ciągle proponowała mi nowe cudowne diety z zagranicy,
+                plany ćwiczeń na spalanie tłuszczu, herbatki odchudzające i inne magiczne środki.</p>
+            <p>Niczego z tego nawet nie próbowałam. Myślałam: „Dlaczego ja, starsza kobieta, mam się męczyć z otyłością?
+                Najlepsze lata mam już za sobą". Spędziłam piękne chwile z mężem, wychowałam dzieci. – Lepiej pomóż mi z
+                wnukiem, zamiast dawać rady – śmiałam się do Moniki.</p>
+            <p>Ale po jakimś czasie przestałam się śmiać, bo z powodu otyłości nie mogłam już wchodzić po schodach – tak
+                bardzo się męczyłam i strasznie bolały mnie kolana. Bałam się, że dostanę zawału, niosąc zakupy do
+                domu... I patrząc w lustro musiałam przyznać Monice rację. Strasznie przytyłam. Mój tyłek był wielki jak
+                u zawodnika sumo. Zwisające fałdy na brzuchu, tłuszcz i potrójny podbródek. Skóra wisiała wszędzie, a
+                cellulit miałam nie tylko na pośladkach i udach, ale nawet na ramionach!</p>
+            <p>Ale nie zawsze tak wyglądałam. Co spowodowało, że z zgrabnej, atrakcyjnej kobiety stałam się kimś tak
+                otyłym? Największy wpływ miała tragedia, którą przeżyłam 7 lat temu...</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    Fałdy tłuszczu znikały jak za dotknięciem czarodziejskiej różdżki
+                </p>
+            </div>
+
+            <p>Z moim Tomaszem poznaliśmy się jeszcze w liceum. Tak się złożyło, że oboje jeździliśmy autobusem z
+                Gdańska. – Gdy tylko cię zobaczyłem, pomyślałem: „To będzie moja przyszła żona” – śmiał się wtedy
+                Tomasz. Byliśmy szczęśliwym małżeństwem prawie 30 lat. Aż do tego tragicznego dnia, gdy po kolacji
+                siedzieliśmy przy stole.</p>
+            <p>Tomasz nagle złapał się za serce, upadł i już się nie podniósł. Pogotowie przyjechało za późno.
+                Pochowałam męża w dniu moich 50. urodzin.</p>
+            <p>Wszystkie moje życiowe plany zawaliły się jak domek z kart. Razem z Tomaszem prowadziliśmy cukiernię na
+                miejskim targu. Plany były takie, że będziemy jeszcze kilka lat pracować, a potem przejdziemy na
+                emeryturę i zbudujemy mały domek za miastem. Działkę już kupiliśmy. Myślenie o emeryturze przestało mieć
+                sens. Zostałam sama ze sklepem i musiałam pracować za nas dwoje.</p>
+
+            <p>Bałam się, że nie dam sobie sama rady. Monika wtedy jeszcze studiowała i mieszkała ze mną. Nie mogłam się
+                załamać. Musiałam zapewnić córce godne życie.</p>
+            <p>Wstawałam o 4 rano i jechałam trzęsąc się w samochodzie Tomasza do piekarni i kilku hurtowni po świeże
+                produkty. Poza tym zawsze bałam się prowadzić samochód. Pracowałam cały tydzień, z wyjątkiem
+                niedzieli.</p>
+            <p>Ostatecznie, dzięki zabójczemu tempu pracy, udało mi się utrzymać cukiernię. Cały ten wysiłek odbił się
+                na moim wyglądzie. Byłam tak zajęta, że jadłam bardzo nieregularnie, co całkowicie spowalnia metabolizm.
+                Do tego codziennie jadłam słodkie wypieki, które mnie otaczały (potrafiłam zjeść nawet 12 pączków
+                dziennie!). I ten ciągły smutek po Tomaszu, pocieszanie się jedzeniem. Doszła też menopauza... Po kilku
+                miesiącach ważyłam o 20 kg więcej.</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    − Halino, kto tam za ladą stoi za ciebie jak gruba baba? Nie boisz się, że zje cały towar? –
+                    zapytała
+                    kiedyś moja kuzynka podczas rozmowy telefonicznej.
+                </p>
+            </div>
+
+            <p>Okazało się, że jej znajoma kupowała u mnie ciasta i mnie nie poznała... Zamurowało mnie, nie wiedziałam,
+                co powiedzieć. Szybko odłożyłam słuchawkę i zaczęłam gorzko płakać. – Gdyby choć połowę tego przeżyły,
+                co ja, wyglądałyby sto razy gorzej – powiedziałam do siebie zrozpaczona.</p>
+
+            <div class="container my-5" style="max-width: 650px">
+                <div class="card shadow-lg border-0 overflow-hidden rounded-4">
+                    <div class="row g-0">
+                        <img src="/media/before-v1.jpg" alt="" class="b-lazy b-loaded">
+                    </div>
+                    <div class="card-body text-center bg-warning text-white fw-medium fs-5 py-3">
+                        Gdy patrzę na stare zdjęcia, nie mogę uwierzyć, że tak bardzo przytyłam...
+                    </div>
+                </div>
+            </div>
+
+            <p>Monika zaraz po szkole dostała pracę w międzynarodowej firmie i wyjechała do Irlandii. Często
+                rozmawiałyśmy przez telefon. Miała dobrą pracę, ładne mieszkanie. W firmie poznała porządnego chłopaka,
+                również z Polski.</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    Nie mogłam zawstydzić mojej córki!
+                </p>
+            </div>
+
+            <p>− Mamo, mamy to! Zaręczyliśmy się! Za 6 miesięcy będzie ślub! – powiedziała córka przez telefon rok temu,
+                przeszczęśliwa. Oczywiście, byłam bardzo szczęśliwa. Jak każda matka. Ale od razu wpadłam w panikę:</p>
+            <p>− Będę matką panny młodej na weselu. Jak mam się tam pojawić taka gruba? Jaką sukienkę założę, żeby ukryć
+                te fałdy tłuszczu? Spojrzałam w lustro i się załamałam.</p>
+            <p>Wyobrażałam sobie, jak rodzina przyszłego zięcia patrzy na mnie z obrzydzeniem. Jego matka to piękna,
+                szczupła kobieta (widziałam zdjęcia). A ja – gruba beczka. Nie mogłam do tego dopuścić! Miałam 6
+                miesięcy, żeby się ogarnąć.</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    Chciałam schudnąć i tylko wyrzuciłam pieniądze w błoto
+                </p>
+            </div>
+
+            <p>Moja walka dopiero się zaczęła. Nie wierzyłam, że mogę schudnąć od jakichś herbatek czy leków
+                reklamowanych w internecie. To jakby iść na słonia z siatką na motyle... Zdecydowałam się na ścisłą
+                dietę i treningi z trenerem personalnym. Wzięłam na to kredyt, bo nie było mnie stać na taki
+                wydatek.</p>
+            <p>– Co to za wymówki?! Jeszcze 10 powtórzeń!!! – wrzeszczał trener, gdy byłam tak wyczerpana, że ledwo
+                widziałam. Kręciło mi się w głowie i sapałam jak pies!</p>
+            <p>On miał sportową, umięśnioną sylwetkę, był młody. Nie rozumiał, że dla starszej i otyłej kobiety takie
+                ćwiczenia to nadludzki wysiłek. Myślał, że jestem leniwa. Poza tym ludzie na siłowni patrzyli na mnie
+                jak na trędowatą. Jeden chłopak, który przyszedł z dziewczyną, udawał, że robi mu się niedobrze, gdy
+                mnie zobaczył.</p>
+            <p>Wtedy coś we mnie pękło. Przestałam ćwiczyć i zaczęłam płakać jak dziecko. Płakałam tak mocno, że ledwo
+                oddychałam. Trener zaprowadził mnie na zaplecze. Tam trochę się uspokoiłam.</p>
+            <p>Czułam się zawstydzona, że zrobiłam taką scenę. – Spokojnie, większość ludzi pada na pierwszym treningu –
+                uspokajał mnie trener. – Ciało jest przeciążone nadwagą, więc wszystko boli.</p>
+            <p>Szczerze mówiąc, ta informacja mnie nie uspokoiła.</p>
+            <p>Ale najgorsze miało dopiero nadejść. Dietetyczka dała mi taki jadłospis, że jadłam tylko niskokaloryczne
+                sałatki, więc byłam bardzo osłabiona. Ciemniało mi przed oczami. – Jezu, Halino, jak ty wyglądasz, blada
+                jesteś jak ściana, jesteś chora? – zapytała sąsiadka, zszokowana moim wyglądem. Powiedziałam sobie: -
+                Dobrze, spróbuję wytrzymać. Może warto.</p>
+            <p>Nie było warto. Ciągle byłam głodna, ten głód niszczył mnie fizycznie i psychicznie. Badania krwi
+                wykazały anemię. Gdy zobaczyłam wyniki, parsknęłam śmiechem z absurdu sytuacji – jak mogę mieć anemię,
+                mając ponad 40 kg nadwagi? Okazało się, że to bardzo częsty problem przy dietach.</p>
+            <p>Do tego zniszczyłam kolano przez ćwiczenia. A zatrudniłam trenera i dietetyczkę właśnie po to, by zadbali
+                o moje bezpieczeństwo podczas odchudzania. I co? Uszkodziłam się i jeszcze za to zapłaciłam. Szaleństwo.
+                I dodam tylko – nie schudłam ani kilograma!</p>
+            <p>Byłam załamana. Byłam przekonana, że nie ma już dla mnie nadziei. Wszystko się zmieniło tego dnia, gdy na
+                targu spotkałam moją dawną przyjaciółkę.</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    Nie mogłam uwierzyć, że schudła 40 kg!
+                </p>
+            </div>
+
+            <p>− Halino, kochanie moje! – usłyszałam znajomy głos przy stoisku. To była Agnieszka, moja koleżanka ze
+                szkolnej ławki, przez którą ledwo się mieściłam w ławce, bo wtedy ważyła 100 kg! Nie mogłam uwierzyć, że
+                to ona! Wyglądała świetnie, jakby zgubiła połowę dawnej wagi. Promieniała energią i szczęściem.</p>
+            <p>− Jak ona to zrobiła? – pomyślałam od razu. Od przedszkola Agnieszka była pulchną kuleczką. Nadwaga u
+                niej była dziedziczna. Czy zaczęła zdrowiej żyć? Czy znalazła lepszego trenera i dietetyka?</p>
+            <p>− Błąd! Nic z tych rzeczy, kochanie! Syn przywiózł mi jakiś czas temu z podróży służbowej do Tokio taką
+                super formułę, która sprawia, że tłuszcz sam zamienia się w energię i znika. Bez diety i ćwiczeń.</p>
+
+            <div class="container my-5" style="max-width: 650px">
+                <div class="card shadow-lg border-0 overflow-hidden rounded-4">
+                    <div class="row g-0">
+                        <img src="/media/img_product_2_limevia_no_tabs-v1.jpg" alt="" class="b-lazy b-loaded">
+                    </div>
+                </div>
+            </div>
+
+
+            <p>− Ten preparat naprawdę topi kilogramy w zawrotnym tempie: 16 kg w 21 dni. W Japonii mówią o nim
+                wszystkie media. Używałam go prawie 3 miesiące i teraz, jak widzisz, jestem piękna i szczęśliwa jak
+                nigdy w życiu! Napisałam ci tutaj, gdzie możesz go zdobyć – powiedziała i podała mi karteczkę.</p>
+
+            <p>− Tylko bądź ostrożna, kochana – dodała Agnieszka, patrząc mi prosto w oczy – na rynku jest teraz mnóstwo
+                podejrzanych podróbek. Tylko w jednym miejscu można dostać oryginalną japońską kurację.</p>
+            <p>Nie mogłam w to wszystko uwierzyć. − Post i ćwiczenia nic mi nie dały, a jakaś japońska kuracja po prostu
+                mnie odchudzi? – Może Agnieszka przeszła operację zmniejszenia żołądka albo coś podobnego... I po prostu
+                nie chce się przyznać? – myślałam pełna wątpliwości.</p>
+            <p>Z drugiej strony, co mam do stracenia? – Gorzej już być nie może – pomyślałam i zdecydowałam się. Teraz
+                wiem, że to była najlepsza decyzja w moim życiu. Myślałam, że taki rewolucyjny wynalazek będzie
+                kosztował majątek. Zdziwiłam się, gdy zorientowałam się, że w porównaniu z dietetykiem i trenerem
+                personalnym – to było prawie za darmo.</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    Fałdy tłuszczu znikały jak za dotknięciem czarodziejskiej różdżki
+                </p>
+            </div>
+
+            <p>Już pierwszego dnia kuracji poczułam więcej siły, energii i optymizmu. Następnego dnia, gdy się
+                obudziłam, byłam w szoku! Pogładziłam swój brzuch i poczułam, że jest o wiele bardziej płaski.
+                Zmierzyłam się. Wynik? 2 cm mniej w talii! W jeden dzień i jedną noc!</p>
+            <p>Czasem czułam przyjemne mrowienie i ciepło pod skórą. Wyobrażałam sobie wtedy, że moje ciało zamieniło
+                się w maszynę do spalania kalorii. To było niesamowite uczucie, bo napełniało mnie energią. Było
+                dokładnie tak, jak mówiła Agnieszka – tłuszcz sam zamieniał się w energię, przez co czułam się sto razy
+                lepiej. I tylko dodam – nie ćwiczyłam ani nie rezygnowałam z ulubionego jedzenia.</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    – Co to za magia? – pomyślałam, gdy bez problemu włożyłam sukienkę, w którą nie mieściłam się od 5
+                    lat...
+                </p>
+            </div>
+
+            <p>Chudłam w niesamowitym tempie. I to całkowicie naturalnie, bez żadnych skutków ubocznych. Byłam tak
+                szczęśliwa, że miałam ochotę wyjść na ulicę i podzielić się tą cudowną metodą z każdym otyłym
+                człowiekiem. To jest ratunek dla ludzi z nadwagą!</p>
+            <p>Po 21 dniach kuracji weszłam na wagę. Miałam 16 kg mniej – dokładnie tak, jak mówiła Agnieszka. Już wtedy
+                wyglądałam znacznie lepiej. Mogłam się ładnie ubrać, nawet twarz mi wyszczuplała i wyglądałam
+                atrakcyjniej.</p>
+            <p>W sumie schudłam 43 kg w około 2 miesiące. Ze starej, grubej kobiety zamieniłam się w zgrabną kocicę,
+                której wszyscy nieustannie prawią komplementy. To niesamowite uczucie, którego życzę każdej
+                kobiecie!</p>
+
+            <div class="container my-5" style="max-width: 650px">
+                <div class="card shadow-lg border-0 overflow-hidden rounded-4">
+                    <div class="row g-0">
+                        <img src="/media/img-4-33b12d7c-v1.png" alt="" class="b-lazy b-loaded">
+                    </div>
+                    <div class="card-body text-center bg-warning text-white fw-medium fs-5 py-3">
+                        Zobaczcie tylko, jak zniknęły wszystkie fałdy z mojego brzucha!
+                    </div>
+                </div>
+            </div>
+
+            <p>− Cześć, Moniczko, odwiedzasz mamę? – zapytała mnie kiedyś sąsiadka, gdy otwierałam drzwi. Pomyliła mnie
+                z moją szczupłą córką! Kiedy weszłam do mieszkania, aż podskoczyłam z radości.</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    Na weselu córki zeszłam z parkietu jako ostatnia
+                </p>
+            </div>
+
+            <p>Czułam nową energię. Jakby razem z kilogramami zniknęły także lata zmartwień. Gdy córka poprosiła, bym
+                przyleciała do Irlandii 2 tygodnie wcześniej i pomogła jej w przygotowaniach do ślubu, bez wahania się
+                zgodziłam.</p>
+            <p>Gdy Monika zobaczyła mnie na lotnisku, oniemiała. Dosłownie opadła jej szczęka od wrażenia. Spodziewała
+                się grubej, zaniedbanej staruszki. A ja stałam przed nią wyprostowana, promienna i szczęśliwa. W
+                sukience podkreślającej moje nowe, zgrabne kształty!</p>
+            <p>− Mamo, wyglądasz jak z tego programu, gdzie kobiety przechodzą metamorfozę marzeń! Ale poważnie – jak to
+                zrobiłaś? Zaczęłaś w końcu stosować te diety, które ci wysyłałam? – zapytała Monika z podziwem.</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    Uśmiechałam się tajemniczo, ale w środku aż pękałam ze śmiechu!
+                </p>
+            </div>
+
+            <p>Pomogłam córce we wszystkim. Razem wybierałyśmy suknię i dekorowałyśmy salę. Upiekłam też mój słynny
+                tort. Goście nie mogli uwierzyć, że sama upiekłam aż 10 sztuk. Mama pana młodego dyskretnie podeszła do
+                mnie podczas przyjęcia:</p>
+            <p>− Kochana, jak ty to robisz, że niczego sobie nie odmawiasz, a jesteś taka szczupła? Ja już nawet nie
+                pamiętam, kiedy zjadłam normalny obiad albo coś słodkiego... Miałam liposukcję, to było okropnie
+                bolesne!</p>
+
+            <div class="container my-5" style="max-width: 650px">
+                <div class="card shadow-lg border-0 overflow-hidden rounded-4">
+                    <div class="row g-0">
+                        <div class="overflow-hidden" style="max-height: 850px;">
+                            <img src="/media/wedding-v1.jpg" alt="" class="b-lazy b-loaded">
+                        </div>
+                    </div>
+                    <div class="card-body text-center bg-warning text-white fw-medium fs-5 py-3">
+                        To ja z Moniką tuż przed ślubem.
+                    </div>
+                </div>
+            </div>
+
+            <p>Okazało się, że mama mojego zięcia od lat się głodzi, męczy i przechodzi kosztowne oraz niebezpieczne
+                zabiegi. Nie mogła uwierzyć, że jem normalnie – co chcę i kiedy chcę – i że jestem taka szczupła.</p>
+            <p>Wszyscy goście bawili się do białego rana. Ja jednak jako ostatnia zeszłam z parkietu. Całe wesele
+                tańczyłam z Pawłem – wujkiem pana młodego, którego poznałam dopiero tam.</p>
+            <p>− Nie mogłem oderwać od ciebie wzroku. Wyróżniałaś się spośród wszystkich kobiet na przyjęciu. Twój
+                promienny uśmiech mnie zachwycił. Lśniłaś jak gwiazda! – wyznał później.</p>
+
+            <div class="container my-4 rounded-3" style="background-color: #801243;">
+                <p class="text-white text-center fw-bold py-4 fs-5">
+                    Szczęście można znaleźć w każdym wieku
+                </p>
+            </div>
+
+
+            <p>Paweł zaczął okazywać mi zainteresowanie, ale na początku go odrzucałam. – Po co mi to? Ze wszystkim
+                poradzę sobie sama – mówiłam sobie. Ale Paweł był uparty. W rocznicę naszego poznania pojawił się u mnie
+                w domu z pierścionkiem. – Czy chcesz oświetlić mi drogę do końca, moja gwiazdeczko? – zapytał na
+                kolanach w przedpokoju. Zaniemówiłam. W końcu udało mi się powiedzieć tylko jedno słowo – Tak.</p>
+
+            <div class="container my-5" style="max-width: 650px">
+                <div class="card shadow-lg border-0 overflow-hidden rounded-4">
+                    <div class="row g-0">
+                        <img src="/media/para2-v1.jpg" alt="" class="b-lazy b-loaded">
+                    </div>
+                    <div class="card-body text-center bg-warning text-white fw-medium fs-5 py-3">
+                        Razem patrzymy w przyszłość z optymizmem
+                    </div>
+                </div>
+            </div>
+
+            <p>Gdy pomyślę, że tamtego dnia na targu mogłam nie posłuchać Agnieszki i nie skorzystać z formuły
+                odchudzającej – straciłabym ogromną szansę na szczęście... Bo szczęście może zapukać w każdym wieku.
+                Trzeba tylko otworzyć mu drzwi.</p>
+
+            <div class="container my-5">
+                <h3 class="fw-bold mb-3" style="color: #2f016a">Jak zdobyć Limevia Pure?</h3>
+
+                <p class="fs-5">
+                    <strong>Masz ogromne szczęście!</strong>
+                    Dziś <strong>Limevia Pure</strong> jest dostępny dla wszystkich
+                    <span class="text-pink fw-semibold"> za jedyne 49 zł</span>!
+                </p>
+
+                <p class="fw-bold mt-3">
+                    Możesz dołączyć do kampanii do
+                    <span class="text-pink" id="campaign-date"></span>
+                    włącznie.
+                </p></div>
+        </div>
+        <div class="note attention nature-offer-notice">
+            <div class="container">
+                <div class="note-wrap">
+                    <div class="note-text">
+                        <p><b>Ważne!</b></p>
+                        <p id="seasonal-text" data-product="Limevia Pure"></p>
+                        <div class="d-flex justify-content-center">
+                            <a href="#scroll" class="btn btn-outline-danger rounded-pill d-inline-flex align-items-center gap-2 mt-2">
+                                Zamów Limevia Pure w promocyjnej cenie!
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="container" id="quiz_form">
+            <div id="scroll"></div>
+            <div class="quiz_wrap">
+                <div class="quiz-header">
+                    <div class="order-title" style="display: block;">Formularz kontaktowy</div>
+                </div>
+
+                <div class="quiz-body">
+
+                    <div class="quiz-step quiz-form quiz-step--wide active">
+                        <div class="mb-2 text-center">
+                            <div style="color: green; font-weight: bold;">
+                                Najniższa możliwa cena!
+                            </div>
+                            <div>
+                                <span class="price-label">Cena:</span>
+                                <span class="old-price">199 zł</span>
+                                <span class="new-price me-2">49 zł</span>
+                            </div>
+                        </div>
+                        <img src="/media/img_product_1_limevia_no_tabs-v1.jpg" alt="" style="max-width: 350px; height:auto; display:block;" class="mb-2 rounded">
+
+
+                        <div class="mt-4">
+                            <div class="row justify-content-center">
+                                <div class="col">
+                                    <div id="contact-form" class="contact-preview">
+                                    <div>
+  <form id="contact-preview-form" method="post" action="/article/" novalidate>
+    <p id="submission-message" role="status" aria-live="polite"></p>
+    <fieldset id="contact-step-one" disabled>
+      <legend>Krok 1 z 2 — dane kontaktowe</legend>
+      <label for="first-name">Imię</label>
+      <input id="first-name" type="text" autocomplete="given-name" required maxlength="100">
+      <label for="last-name">Nazwisko</label>
+      <input id="last-name" type="text" autocomplete="family-name" required maxlength="100">
+      <label for="phone">Telefon</label>
+      <div class="national-phone"><span>+48</span><input id="phone" type="tel" autocomplete="tel" inputmode="numeric" required maxlength="9" placeholder="500600700" data-national-phone></div>
+      <div class="submission-actions"><button type="button" id="contact-next" data-submission-primary>Dalej</button></div>
+    </fieldset>
+    <fieldset id="contact-step-two" hidden disabled>
+      <legend>Krok 2 z 2 — adres dostawy</legend>
+      <label for="street">Ulica</label>
+      <input id="street" type="text" autocomplete="address-line1" required maxlength="200">
+      <label for="building">Numer domu / mieszkania</label>
+      <input id="building" type="text" autocomplete="address-line2" required maxlength="50">
+      <label for="postal-code">Kod pocztowy</label>
+      <input id="postal-code" type="text" autocomplete="postal-code" required maxlength="32" data-postal-code>
+      <label for="city">Miejscowość</label>
+      <input id="city" type="text" autocomplete="address-level2" required maxlength="100">
+      <div class="submission-actions">
+        <button type="button" id="contact-back" class="preview-back">Wstecz</button>
+        <button type="submit" data-submission-primary>Wyślij</button>
+      </div>
+    </fieldset>
+  </form>
+</div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+
+            <div class="quiz-footer">
+                Pozostało promocyjnych zestawów:
+                <div class="pcs"><span id="pcs-left" class="pack_count">48</span> szt.</div>
+            </div>
+        </div>
+
+        <div class="container" style="max-width: 1000px">
+            <div class="comments-title">
+                <div class="comments-title-icon"></div>
+                Komentarze
+            </div>
+
+            <div class="comments-wrap">
+                <div class="comments-item">
+                    <div class="comments-item-info">
+                        <img src="/media/comment_1-v1.jpg" alt="User" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+                        <div>
+                            <div class="name">Anna Nowicka</div>
+                            <div class="date">
+                                <span class="comment_date">25.10.2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comments-item-content">
+                        <div class="spacer"></div>
+                        <div class="text">
+                            <p>👏 Brawa dla pani Haliny za odwagę! Podziwiam tak silne kobiety.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="comments-item">
+                    <div class="comments-item-info">
+                        <img src="/media/comment_2-v1.jpg" alt="User" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+                        <div>
+                            <div class="name">Magdalena Wysocka</div>
+                            <div class="date">
+                                <span class="comment_date">25.10.2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comments-item-content">
+                        <div class="spacer"></div>
+                        <div class="text">
+                            <p>Czy ktoś już wypróbował tę kurację i może ją polecić? Co o niej sądzicie, działa?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="comments-item">
+                    <div class="comments-item-info">
+                        <img src="/media/comment_4-v1.jpg" alt="User" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+                        <div>
+                            <div class="name">Joanna Borkowska</div>
+                            <div class="date">
+                                <span class="comment_date">25.10.2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comments-item-content">
+                        <div class="spacer"></div>
+                        <div class="text">
+                            <p>Też chciałabym się dowiedzieć. Czy ktoś już tego próbował? Nie mogę już na siebie
+                                patrzeć
+                                w lustrze. Kiedyś byłam całkiem ładna, a teraz wyglądam jak krowa. 😞 Jeśli ktoś to
+                                przeżył, proszę, niech szczerze podzieli się doświadczeniem...</p>
+                        </div>
+                    </div>
+                    <div class="answer">
+                        <div class="spacer"></div>
+                        <div class="comments-item">
+                            <div class="comments-item-info">
+                                <img src="/media/comment_5-v1.jpg" alt="User" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+                                <div>
+                                    <div class="name">Iwona Zawadzka</div>
+                                    <div class="date">
+                                        <span class="comment_date">27.10.2025</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comments-item-content">
+                                <div class="spacer"></div>
+                                <div class="text">
+                                    <p>Joanno, ja spróbowałam i gorąco polecam! Jedyna kuracja odchudzająca, która
+                                        naprawdę działa. Mam już swoje lata (48), więc nie wszystko mi pomaga.
+                                        Dostałam
+                                        tę kurację od córki, która nie mogła już na mnie patrzeć... A po mniej niż
+                                        miesiącu jestem szczupła jak za młodu! 😊 I córka już się nie wstydzi
+                                        wychodzić
+                                        ze mną na miasto. Polecam z całego serca!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="comments-item">
+                    <div class="comments-item-info">
+                        <img src="/media/comment_6-v1.jpg" alt="User" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+                        <div>
+                            <div class="name">Milena Majewska</div>
+                            <div class="date">
+                                <span class="comment_date">27.10.2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comments-item-content">
+                        <div class="spacer"></div>
+                        <div class="text">
+                            <p>Super, Halino! Chwytaj życie garściami! Też się ostatnio zapuściłam, mam okropne
+                                fałdy
+                                tłuszczu na całym ciele. Myślałam o diecie i ćwiczeniach, ale po przeczytaniu tego
+                                tutaj
+                                – nawet nie zamierzam próbować. Dobrze, że jest taka kuracja, na pewno spróbuję!</p>
+                        </div>
+                    </div>
+                    <div class="answer">
+                        <div class="spacer"></div>
+                        <div class="comments-item">
+                            <div class="comments-item-info">
+                                <img src="/media/comment_7-v1.jpg" alt="User" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+                                <div>
+                                    <div class="name">Tamara Lisowska</div>
+                                    <div class="date">
+                                        <span class="comment_date">29.10.2025</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comments-item-content">
+                                <div class="spacer"></div>
+                                <div class="text">
+                                    <p>Mileno, nie idź do dietetyka! Tylko weźmie od ciebie pieniądze i będziesz
+                                        musiała
+                                        tłumaczyć się z każdego kęsa.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="comments-item">
+                    <div class="comments-item-info">
+                        <img src="/media/comment_8-v1.jpg" alt="User" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+                        <div>
+                            <div class="name">Aleksandra Domańska</div>
+                            <div class="date">
+                                <span class="comment_date">31.10.2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comments-item-content">
+                        <div class="spacer"></div>
+                        <div class="text">
+                            <p>Super kuracja, kobiety – bierzcie, póki jest dostępna!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comments-item">
+                    <div class="comments-item-info">
+                        <img src="/media/comment_13-v1.jpg" alt="User" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+                        <div>
+                            <div class="name">Beata Wójcik</div>
+                            <div class="date">
+                                <span class="comment_date">2.11.2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comments-item-content">
+                        <div class="spacer"></div>
+                        <div class="text">
+                            <p>Uwielbiam, uwielbiam, uwielbiam! To takie proste, że aż szokujące. Nic nie trzeba
+                                robić,
+                                a kilogramy znikają – fantastyczne! 😊</p>
+                        </div>
+                    </div>
+                    <div class="answer">
+                        <div class="spacer"></div>
+                        <div class="comments-item">
+                            <div class="comments-item-info">
+                                <div class="ava">
+                                    <img src="/media/comment_17-v1.jpg" alt="" class="b-lazy b-loaded">
+                                </div>
+                                <div>
+                                    <div class="name">Monika Pawlak</div>
+                                    <div class="date">
+                                        <span class="comment_date">2.11.2025</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comments-item-content">
+                                <div class="spacer"></div>
+                                <div class="text">
+                                    <p>Beato, dobrze, ale czy to naprawdę działa? Nie ma żadnych skutków
+                                        ubocznych?</p>
+                                </div>
+                            </div>
+
+                            <div class="comments-item">
+                                <div class="comments-item-info">
+                                    <div class="ava">
+                                        <img src="/media/comment_13-v1.jpg" alt="" class="b-lazy b-loaded">
+                                    </div>
+                                    <div>
+                                        <div class="name">Beata Wójcik</div>
+                                        <div class="date">
+                                            <span class="comment_date">3.11.2025</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="comments-item-content">
+                                    <div class="spacer"></div>
+                                    <div class="text">
+                                        <p>Moniko, kiedyś byłam chorobliwie otyła, ledwo się ruszałam, a po
+                                            zastosowaniu
+                                            kuracji zrzuciłam cały nadmiar tłuszczu – już 27 kilogramów i nadal
+                                            kontynuuję. Czuję się jak milion dolarów... i tak wyglądam! Już trzech
+                                            mężczyzn zaprosiło mnie na randkę. Gorąco polecam! I żadnych skutków
+                                            ubocznych – to czysta natura!!</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="comments-item">
+                                <div class="comments-item-info">
+                                    <div class="ava">
+                                        <img src="/media/comment_17-v1.jpg" alt="" class="b-lazy b-loaded">
+                                    </div>
+                                    <div>
+                                        <div class="name">Monika Pawlak</div>
+                                        <div class="date">
+                                            <span class="comment_date">3.11.2025</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="comments-item-content">
+                                    <div class="spacer"></div>
+                                    <div class="text">
+                                        <p>W takim razie muszę to mieć! Właśnie czekam na paczkę, jak tylko
+                                            wypróbuję –
+                                            opiszę efekty.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#scroll" onclick="document.location.hash='scroll'; return false;" class="button">Kliknij
+                    tutaj, aby <span style="color: #801243">skorzystać z promocji</span></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="container card bg-light">
+    <div class="card-body">
+        <p style="color: rgb(114, 114, 114)">
+            *Przedstawiona historia jest historią fikcyjną, stworzoną na potrzeby pozycjonowania produktu w
+            wyszukiwarce. Prezentowane produkty to suplementy diety/kosmetyki. Nie należy stosować w przypadku
+            nadwrażliwości na którykolwiek ze składników danego produktu. Skład, sposób używania, właściwości,
+            środki
+            ostrożności, sposób przechowywania oraz termin ważności znajdują się na opakowaniu każdego produktu. W
+            przypadku przyjmowania innych preparatów (wyrobów medycznych, leków itd.), zaleca się konsultację z
+            lekarzem
+            pierwszego kontaktu. Nie gwarantujemy uzyskania takich samych efektów dla każdego użytkownika naszych
+            produktów, opisane działania poszczególnych produktów są indywidualne dla każdej osoby i mogą dawać
+            różne
+            efekty w zależności od indywidualnych uwarunkowań każdego organizmu.<br>
+            Suplement diety nie może być stosowany jako substytut zróżnicowanej diety.</p></div>
+    <div class="card-body">
+        <h5>Badania:</h5>
+        <ul class="list-unstyled small">
+            <li><a href="https://www.mdpi.com/1422-0067/24/5/4476" class="text-decoration-none">• Curcumin Supplementation and Human Disease: A Scoping Review of
+                Clinical Trials </a></li>
+            <li><a href="https://www.mdpi.com/1422-0067/24/4/3323" class="text-decoration-none">• Therapeutic Effect of
+                Curcumin on Metabolic Diseases: Evidence from Clinical Studies</a></li>
+            <li>
+                <a href="https://www.mdpi.com/2072-6643/16/11/1728" class="text-decoration-none">• Is Curcumin Intake Really Effective for Chronic Inflammatory Metabolic
+                    Disease? A Review of Meta-Analyses of Randomized Controlled Trials</a></li>
+            <li><a href="https://www.mdpi.com/2304-8158/6/10/92" class="text-decoration-none">• Curcumin: A Review of
+                Its Effects on Human Health</a></li>
+            <li><a href="https://onlinelibrary.wiley.com/doi/10.1002/ptr.6855" class="text-decoration-none">• Piperine:
+                A review of its biological effects</a></li>
+            <li><a href="https://www.jpsbr.org/volume_10/Issue_1_htm_files/JPSBR21RS6013.pdf" class="text-decoration-none">• Biological Evidence of Piperine</a></li>
+            <li><a href="https://www.sciencedirect.com/science/article/pii/S2590098620300142" class="text-decoration-none">• Piperine: A comprehensive review of methods of isolation,
+                purification, and biological properties</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10003109" class="text-decoration-none">• Curcumin
+                Supplementation and Human Disease: A Scoping Review of Clinical Trials</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/32929825/" class="text-decoration-none">• Piperine: A review of
+                its biological effects </a></li>
+
+        </ul>
+
+        <hr>
+        <div class="d-flex justify-content-between align-items-center flex-wrap">
+            <p class="mb-0">© 2025</p>
+            <div>
+                <a href="mailto:contact@adstellar.eu" class="text-decoration-none me-3">Kontakt</a>
+                <a href="/rules/pl/" class="text-decoration-none me-3">Regulamin</a>
+                <a href="/privacy-policy/pl/" class="text-decoration-none">Polityka Prywatności</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="/js/form-validation.js" defer></script>
+<script src="/js/nature-campaign.js" defer></script>
+<script src="/js/form-environment.js" defer></script>
+<script src="/js/form-config.js?v=728b123" defer></script>
+<script src="/js/submission-client.js?v=autosave-v1" defer></script>
+<script src="/js/submission-ui.js?v=autosave-v1" defer></script></body>
+</html>
